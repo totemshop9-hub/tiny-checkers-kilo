@@ -45,9 +45,9 @@ def ev(b):
  s=0
  for i,p in b.items():
   r=i//4
-  if p=="b":s+=100+r*3
+  if p=="b":s+=100+r*4
   elif p=="B":s+=130+2
-  elif p=="w":s-=100+(7-r)*3
+  elif p=="w":s-=100+(7-r)*4
   elif p=="W":s-=132
  return s
 def ab(b,s,d,a,B):
